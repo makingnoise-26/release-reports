@@ -1,7 +1,7 @@
 # Release reports (public site)
 
 Public, no-login release reports for Making Noise, hosted on GitHub Pages:
-https://makingnoise-26.github.io/release-reports/<release-slug>/
+https://reports.makingnoise.studio/<release-slug>/ (custom domain; also makingnoise-26.github.io/release-reports)
 
 Each release has a folder `<slug>/` with `index.html` (page shell), `config.json` (release details,
 Songstats IDs, benchmark), `raw/` (raw Songstats and Notion answers) and `data.json` (built).
