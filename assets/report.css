@@ -49,6 +49,11 @@ tr:last-child td{border-bottom:none}
 nav.jump{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
 nav.jump a{color:var(--muted);text-decoration:none}
 nav.jump a:hover{color:var(--fg)}
+.hl{padding:10px 0;border-bottom:1px solid var(--line)}.hl:first-child{padding-top:0}.hl:last-child{border-bottom:none;padding-bottom:0}
+.hl-head{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.hl-date{color:var(--muted);font-size:13px;margin-left:auto}
+.hl-quote{margin:8px 0;padding-left:12px;border-left:3px solid var(--accent);font-family:var(--serif);font-size:16px;line-height:1.5}
+.hl-link{margin:0;font-size:13px;color:var(--muted)}
 .bar-row{display:grid;grid-template-columns:70px 1fr 36px;align-items:center;gap:10px;font-size:13px;padding:3px 0}
 .bar-label{color:var(--accent);letter-spacing:1px}
 .bar-track{height:10px;background:var(--grid);border-radius:999px;overflow:hidden}

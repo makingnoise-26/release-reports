@@ -169,6 +169,28 @@
 
     // Radio
     const radio = D.radio || {};
+    const hlBox = $('#radio-highlights');
+    if (hlBox) {
+      const hl = radio.highlights || [];
+      $('#radio-highlights-card').style.display = hl.length ? '' : 'none';
+      hlBox.replaceChildren();
+      hl.forEach((h) => {
+        const item = el('div', 'hl');
+        const head = el('p', 'hl-head');
+        head.append(el('b', null, `${h.dj}${h.station ? ' / ' + h.station : ''}`));
+        if (h.feature) head.append(document.createTextNode(' '), el('span', 'pill live', h.feature));
+        head.append(el('span', 'hl-date', fmtDate(h.date)));
+        item.append(head);
+        if (h.quote) item.append(el('blockquote', 'hl-quote', `“${h.quote}”`));
+        if (safeUrl(h.url)) {
+          const p = el('p', 'hl-link');
+          p.append(link('Listen back', h.url));
+          if (h.listen_from) p.append(document.createTextNode(` from ${h.listen_from}`));
+          item.append(p);
+        }
+        hlBox.append(item);
+      });
+    }
     table($('#stations'), [
       {label: 'Station', value: (r) => link(r.station, r.url)},
       {label: 'Where', value: (r) => (r.city ? `${r.city}, ${r.country}` : r.country)},

@@ -12,6 +12,8 @@ Reads <release>/config.json and the raw answers in <release>/raw/:
   dj.json         Songstats get_tracks_stats, source tracklist,beatport,traxsource, with_playlists
   metrics.json    Notion query rows (partner-safe Release Metrics)
   activity.json   Notion query rows (partner-safe Release Activity)
+  radio_highlights.json  Key radio plays added by hand ([{date, dj, station, feature, url,
+                  listen_from, quote}]). Not touched by the daily update.
   inflyte.json    Club promo feedback copied by hand from the promo company's Inflyte stats page
                   ({captured_at, track, summary, detail: [reviewer, rating, comment, favourite,
                   plays, downloads, pre_saves]}). Not touched by the daily update.
@@ -237,6 +239,8 @@ def main(slug):
                 for r in notion_rows(load(os.path.join(raw, "activity.json")))]
     activity.sort(key=lambda r: r["date"] or "", reverse=True)
 
+    highlights = sorted(load(os.path.join(raw, "radio_highlights.json")) or [], key=lambda r: r.get("date") or "", reverse=True)
+
     promo = None
     inf = load(os.path.join(raw, "inflyte.json"))
     if inf:
@@ -252,7 +256,7 @@ def main(slug):
         "data_through": data_through,
         "headline": headline, "pace": pace,
         "pace_series": {"release": pace_rows, "benchmark": bench_rows},
-        "platforms": platforms, "playlists": playlists, "radio": {"stations": stations, "countries": countries},
+        "platforms": platforms, "playlists": playlists, "radio": {"stations": stations, "countries": countries, "highlights": highlights},
         "social": social, "posts": posts, "dj": dj, "weekly": weekly, "activity": activity,
         "promo": promo,
     }
