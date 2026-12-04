@@ -11,22 +11,29 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-03T12:25:47Z",
- "data_through": null,
+ "updated_at": "2026-12-04T12:58:18Z",
+ "data_through": "2026-12-04",
  "headline": {
   "spotify_streams": 0,
   "spotify_popularity": 0,
-  "shazams": 0,
+  "shazams": 9,
   "radio_plays": 0,
   "radio_stations": 0,
   "playlist_reach": 0,
   "spotify_playlists_now": 0,
-  "social_views": 0,
+  "social_views": 4,
   "dj_support": 0
  },
  "pace": null,
  "pace_series": {
-  "release": [],
+  "release": [
+   {
+    "day": 0,
+    "spotify_streams": 0,
+    "shazams": 9,
+    "radio_plays": null
+   }
+  ],
   "benchmark": [
    {
     "day": 0,
@@ -599,17 +606,17 @@
   },
   {
    "platform": "Apple Music",
-   "now": 0,
-   "total": 0,
-   "editorial": 0,
+   "now": 2,
+   "total": 2,
+   "editorial": 2,
    "reach": null,
    "charts": 0
   },
   {
    "platform": "Amazon Music",
-   "now": 0,
-   "total": 0,
-   "editorial": 0,
+   "now": 1,
+   "total": 1,
+   "editorial": 1,
    "reach": null,
    "charts": 0
   },
@@ -646,7 +653,44 @@
    "charts": 0
   }
  ],
- "playlists": [],
+ "playlists": [
+  {
+   "playlist": "New in Dance",
+   "platform": "Apple Music",
+   "curator": "Apple Music Dance",
+   "type": "Editorial",
+   "followers": null,
+   "top": 38,
+   "position": 39,
+   "added": "2026-12-04",
+   "removed": null,
+   "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69"
+  },
+  {
+   "playlist": "New Music Daily",
+   "platform": "Apple Music",
+   "curator": "Apple Music",
+   "type": "Editorial",
+   "followers": null,
+   "top": 233,
+   "position": 236,
+   "added": "2026-12-04",
+   "removed": null,
+   "url": "https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5"
+  },
+  {
+   "playlist": "Brand New Music (GB)",
+   "platform": "Amazon Music",
+   "curator": "Amazon Music",
+   "type": "Editorial",
+   "followers": null,
+   "top": 53,
+   "position": 53,
+   "added": "2026-12-04",
+   "removed": null,
+   "url": "https://music.amazon.co.uk/playlists/B01LYFJHPB"
+  }
+ ],
  "radio": {
   "stations": [],
   "countries": []
@@ -658,12 +702,51 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 0,
-  "youtube_videos": 0
+  "youtube_views": 4,
+  "youtube_videos": 1
  },
- "posts": [],
+ "posts": [
+  {
+   "by": "Jammer - Topic",
+   "platform": "YouTube",
+   "followers": 613,
+   "views": 4,
+   "posted": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
+   "per_follower": 0.0
+  }
+ ],
  "dj": [],
- "weekly": [],
+ "weekly": [
+  {
+   "week": "2026-12-06",
+   "metric": "TikTok creations",
+   "platform": "TikTok",
+   "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-06",
+   "metric": "Shazams",
+   "platform": "All platforms",
+   "value": 9,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-06",
+   "metric": "Streams",
+   "platform": "Spotify",
+   "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-06",
+   "metric": "Playlist reach",
+   "platform": "Spotify",
+   "value": 0,
+   "source": "Songstats"
+  }
+ ],
  "activity": [
   {
    "date": "2026-12-04",
@@ -673,6 +756,33 @@
    "detail": "Radio edit with the vocal intro goes live on release day.",
    "link": null,
    "status": "Planned"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "New Music Daily (Apple Music)",
+   "type": "Playlist add",
+   "who": "Apple Music",
+   "detail": "Editorial, top position #233",
+   "link": "https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Brand New Music (Amazon Music)",
+   "type": "Playlist add",
+   "who": "Amazon Music",
+   "detail": "Editorial (GB), top position #53",
+   "link": "https://music.amazon.co.uk/playlists/B01LYFJHPB",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "New in Dance (Apple Music)",
+   "type": "Playlist add",
+   "who": "Apple Music Dance",
+   "detail": "Editorial, top position #38",
+   "link": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69",
+   "status": "Done"
   },
   {
    "date": "2026-11-27",
