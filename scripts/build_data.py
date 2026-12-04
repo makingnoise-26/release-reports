@@ -250,7 +250,8 @@ def main(slug):
 
     data_through = hist[-1]["date"] if hist else None
     out = {
-        "release": {k: cfg[k] for k in ("title", "artist", "label", "release_date", "meta", "updates")},
+        "release": {**{k: cfg[k] for k in ("title", "artist", "label", "release_date", "meta", "updates")},
+                    "artwork": cfg.get("artwork")},
         "benchmark": {"title": bench_cfg.get("title"), "release_date": bench_cfg.get("release_date")} if bench_cfg else None,
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "data_through": data_through,

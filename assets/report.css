@@ -54,6 +54,11 @@ nav.jump a:hover{color:var(--fg)}
 .hl-date{color:var(--muted);font-size:13px;margin-left:auto}
 .hl-quote{margin:8px 0;padding-left:12px;border-left:3px solid var(--accent);font-family:var(--serif);font-size:16px;line-height:1.5}
 .hl-link{margin:0;font-size:13px;color:var(--muted)}
+.hero{display:flex;gap:24px;align-items:flex-end}
+.hero-text{min-width:0}
+.artwork{width:180px;height:180px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);flex:none;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.artwork[hidden]{display:none}
+@media (max-width:640px){.hero{flex-direction:column;align-items:flex-start}.artwork{width:140px;height:140px}}
 .bar-row{display:grid;grid-template-columns:70px 1fr 36px;align-items:center;gap:10px;font-size:13px;padding:3px 0}
 .bar-label{color:var(--accent);letter-spacing:1px}
 .bar-track{height:10px;background:var(--grid);border-radius:999px;overflow:hidden}

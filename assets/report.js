@@ -89,6 +89,8 @@
     setText('eyebrow', `${R.label} · Release report`);
     setText('title', `${R.artist} – ${R.title}`);
     setText('meta', R.meta);
+    const art = $('#artwork');
+    if (art && safeUrl(R.artwork)) { art.src = R.artwork; art.alt = `${R.artist} – ${R.title} artwork`; art.hidden = false; }
     const upd = D.updated_at ? d3.utcFormat('%-d %b %Y, %H:%M UTC')(new Date(D.updated_at)) : '–';
     setText('updated', `Last updated ${upd}${D.data_through ? ` · figures to ${fmtDate(D.data_through)}` : ''}. ${R.updates || ''}`);
 
