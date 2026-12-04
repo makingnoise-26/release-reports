@@ -208,6 +208,42 @@
       {label: 'Date', nowrap: true, value: (r) => fmtDate(r.date)}
     ], D.dj || [], {limit: 12, empty: 'No DJ sets or DJ charts detected yet.'});
 
+    // Club promo feedback (Inflyte)
+    const P = D.promo;
+    const promoSec = $('#promo');
+    if (promoSec) {
+      if (!P) promoSec.style.display = 'none';
+      else {
+        const Sm = P.summary || {};
+        setText('promo-note', `${P.track ? P.track + ', s' : 'S'}ent to DJs and radio by ${P.source || 'the promo team'}. Figures as of ${fmtDate(P.captured_at)}.`);
+        setText('p-opened', Sm.opened == null ? '–' : fmt(Sm.opened));
+        setText('p-plays', Sm.plays == null ? '–' : fmt(Sm.plays));
+        setText('p-downloads', Sm.downloads == null ? '–' : fmt(Sm.downloads));
+        setText('p-avg', Sm.avg_rating == null ? '–' : d3.format('.1f')(Sm.avg_rating) + ' / 5');
+        setText('p-ratings', Sm.ratings == null ? '' : `From ${fmt(Sm.ratings)} ratings`);
+        const dist = $('#promo-dist'); dist.replaceChildren();
+        const rc = Sm.rating_counts || {};
+        const maxC = d3.max(Object.values(rc)) || 1;
+        [5, 4, 3, 2, 1].forEach((k) => {
+          const c = rc[k] || 0;
+          const row = el('div', 'bar-row');
+          row.append(el('span', 'bar-label', '★'.repeat(k)));
+          const track = el('span', 'bar-track'); const fill = el('span', 'bar-fill'); fill.style.width = (c / maxC * 100) + '%'; track.append(fill);
+          row.append(track, el('span', 'bar-count', fmt(c)));
+          dist.append(row);
+        });
+        table($('#promo-detail'), [
+          {label: 'Reviewer', value: (r) => r.reviewer},
+          {label: 'Rating', nowrap: true, value: (r) => (r.rating == null ? '–' : '★'.repeat(r.rating) + '☆'.repeat(Math.max(0, 5 - r.rating)))},
+          {label: 'Comments', value: (r) => r.comment},
+          {label: 'Favourite', nowrap: true, value: (r) => r.favourite},
+          {label: 'Plays', num: true, value: (r) => (r.plays == null ? '–' : fmt(r.plays))},
+          {label: 'Downloads', num: true, value: (r) => (r.downloads == null ? '–' : fmt(r.downloads))},
+          {label: 'Pre-saves', num: true, value: (r) => (r.pre_saves == null ? '–' : fmt(r.pre_saves))}
+        ], P.detail || [], {limit: 15, empty: 'No feedback yet.'});
+      }
+    }
+
     // Weekly
     const weekly = D.weekly || [];
     const wStreams = weekly.filter((r) => r.metric === 'Streams' && r.value != null);

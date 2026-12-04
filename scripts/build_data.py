@@ -12,6 +12,9 @@ Reads <release>/config.json and the raw answers in <release>/raw/:
   dj.json         Songstats get_tracks_stats, source tracklist,beatport,traxsource, with_playlists
   metrics.json    Notion query rows (partner-safe Release Metrics)
   activity.json   Notion query rows (partner-safe Release Activity)
+  inflyte.json    Club promo feedback copied by hand from the promo company's Inflyte stats page
+                  ({captured_at, track, summary, detail: [reviewer, rating, comment, favourite,
+                  plays, downloads, pre_saves]}). Not touched by the daily update.
 Missing raw files are treated as empty. The benchmark history is read from
 benchmarks/<benchmark slug>.json (a Songstats historic answer).
 Writes <release>/data.json. Never invents numbers: anything missing is null.
@@ -234,6 +237,13 @@ def main(slug):
                 for r in notion_rows(load(os.path.join(raw, "activity.json")))]
     activity.sort(key=lambda r: r["date"] or "", reverse=True)
 
+    promo = None
+    inf = load(os.path.join(raw, "inflyte.json"))
+    if inf:
+        detail = sorted(inf.get("detail") or [], key=lambda r: (-(num(r.get("rating")) or 0), (r.get("reviewer") or "").lower()))
+        promo = {"source": inf.get("source"), "captured_at": inf.get("captured_at"), "track": inf.get("track"),
+                 "summary": inf.get("summary") or {}, "detail": detail}
+
     data_through = hist[-1]["date"] if hist else None
     out = {
         "release": {k: cfg[k] for k in ("title", "artist", "label", "release_date", "meta", "updates")},
@@ -244,11 +254,12 @@ def main(slug):
         "pace_series": {"release": pace_rows, "benchmark": bench_rows},
         "platforms": platforms, "playlists": playlists, "radio": {"stations": stations, "countries": countries},
         "social": social, "posts": posts, "dj": dj, "weekly": weekly, "activity": activity,
+        "promo": promo,
     }
     with open(os.path.join(folder, "data.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"Wrote {slug}/data.json: {len(playlists)} playlists, {len(stations)} stations, {len(posts)} posts, "
-          f"{len(dj)} DJ, {len(weekly)} weekly rows, {len(activity)} log rows, data through {data_through}")
+          f"{len(dj)} DJ, {len(weekly)} weekly rows, {len(activity)} log rows, {len(promo['detail']) if promo else 0} promo reactions, data through {data_through}")
 
 
 if __name__ == "__main__":

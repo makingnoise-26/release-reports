@@ -19,7 +19,7 @@
 </header>
 
 <nav class="jump" aria-label="Sections">
-<a href="#glance">At a glance</a><a href="#pace">Pace</a><a href="#playlists-section">Playlists</a><a href="#radio">Radio</a><a href="#social">Social</a><a href="#dj-section">DJ support</a><a href="#weekly">Weekly</a><a href="#campaign">Campaign log</a>
+<a href="#glance">At a glance</a><a href="#pace">Pace</a><a href="#playlists-section">Playlists</a><a href="#radio">Radio</a><a href="#social">Social</a><a href="#dj-section">DJ support</a><a href="#promo">Club promo</a><a href="#weekly">Weekly</a><a href="#campaign">Campaign log</a>
 </nav>
 
 <section id="glance">
@@ -78,6 +78,19 @@
 <div class="card"><div id="dj"></div></div>
 </section>
 
+<section id="promo">
+<h2>Club promo feedback</h2>
+<p class="note" id="promo-note"></p>
+<div class="tiles">
+<div class="tile"><p class="tile-label">Opened</p><p class="tile-value" id="p-opened">–</p><p class="tile-sub">DJs and radio who opened the promo</p></div>
+<div class="tile"><p class="tile-label">Plays</p><p class="tile-value" id="p-plays">–</p><p class="tile-sub">Listens on the promo page</p></div>
+<div class="tile"><p class="tile-label">Downloads</p><p class="tile-value" id="p-downloads">–</p><p class="tile-sub">Taken for their sets and shows</p></div>
+<div class="tile"><p class="tile-label">Average rating</p><p class="tile-value" id="p-avg">–</p><p class="tile-sub" id="p-ratings"></p></div>
+</div>
+<div class="card"><h3>Ratings</h3><div id="promo-dist"></div></div>
+<div class="card"><h3>Feedback</h3><div id="promo-detail"></div></div>
+</section>
+
 <section id="weekly">
 <h2>Weekly streaming</h2>
 <div class="card"><h3>Weekly streams by platform</h3><div class="chart" id="weekly-chart"></div></div>
@@ -89,7 +102,7 @@
 <div class="card"><div id="log"></div></div>
 </section>
 
-<p class="foot">Prepared by Making Noise for the artist, management, DSP, radio, press and distribution teams. Streaming, playlist, radio, social and DJ figures from Songstats; weekly figures from Spotify for Artists and The Orchard.</p>
+<p class="foot">Prepared by Making Noise for the artist, management, DSP, radio, press and distribution teams. Streaming, playlist, radio, social and DJ figures from Songstats; club promo feedback from Listen Up via Inflyte; weekly figures from Spotify for Artists and The Orchard.</p>
 </main>
 <script src="../assets/report.js"></script>
 </body>
