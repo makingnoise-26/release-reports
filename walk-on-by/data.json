@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-04T21:46:25Z",
- "data_through": "2026-12-04",
+ "updated_at": "2026-12-05T06:37:59Z",
+ "data_through": "2026-12-05",
  "headline": {
   "spotify_streams": 0,
-  "spotify_popularity": 0,
-  "shazams": 9,
-  "radio_plays": 0,
-  "radio_stations": 0,
-  "playlist_reach": 0,
-  "spotify_playlists_now": 0,
-  "social_views": 4,
+  "spotify_popularity": 1,
+  "shazams": 11,
+  "radio_plays": 1,
+  "radio_stations": 1,
+  "playlist_reach": 23176,
+  "spotify_playlists_now": 1,
+  "social_views": 44,
   "dj_support": 0
  },
  "pace": null,
@@ -32,7 +32,13 @@
     "day": 0,
     "spotify_streams": 0,
     "shazams": 9,
-    "radio_plays": null
+    "radio_plays": 1
+   },
+   {
+    "day": 1,
+    "spotify_streams": 0,
+    "shazams": 11,
+    "radio_plays": 1
    }
   ],
   "benchmark": [
@@ -599,10 +605,10 @@
  "platforms": [
   {
    "platform": "Spotify",
-   "now": 0,
-   "total": 0,
+   "now": 1,
+   "total": 1,
    "editorial": 0,
-   "reach": 0,
+   "reach": 23176,
    "charts": 0
   },
   {
@@ -662,7 +668,7 @@
    "type": "Editorial",
    "followers": null,
    "top": 38,
-   "position": 39,
+   "position": 42,
    "added": "2026-12-04",
    "removed": null,
    "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69"
@@ -674,7 +680,7 @@
    "type": "Editorial",
    "followers": null,
    "top": 233,
-   "position": 236,
+   "position": 237,
    "added": "2026-12-04",
    "removed": null,
    "url": "https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5"
@@ -686,15 +692,44 @@
    "type": "Editorial",
    "followers": null,
    "top": 53,
-   "position": 53,
+   "position": 59,
    "added": "2026-12-04",
    "removed": null,
    "url": "https://music.amazon.co.uk/playlists/B01LYFJHPB"
+  },
+  {
+   "playlist": "New House Music Friday",
+   "platform": "Spotify",
+   "curator": "Ben Dooks",
+   "type": "Listener",
+   "followers": 23176,
+   "top": 181,
+   "position": 181,
+   "added": "2026-12-04",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/5kyDTxrXdC6Qal62iEO5Ty"
   }
  ],
  "radio": {
-  "stations": [],
-  "countries": [],
+  "stations": [
+   {
+    "station": "Mix 101 FM",
+    "country": "ES",
+    "city": "Las Palmas de Gran Canaria",
+    "type": "Airplay Radio",
+    "plays": 1,
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "url": "http://mixradio.eu/"
+   }
+  ],
+  "countries": [
+   {
+    "country": "ES",
+    "stations": 1,
+    "plays": 1
+   }
+  ],
   "highlights": [
    {
     "date": "2026-12-03",
@@ -714,7 +749,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 4,
+  "youtube_views": 44,
   "youtube_videos": 1
  },
  "posts": [
@@ -722,21 +757,14 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 613,
-   "views": 4,
+   "views": 44,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.0
+   "per_follower": 0.1
   }
  ],
  "dj": [],
  "weekly": [
-  {
-   "week": "2026-12-06",
-   "metric": "Playlist reach",
-   "platform": "Spotify",
-   "value": 0,
-   "source": "Songstats"
-  },
   {
    "week": "2026-12-06",
    "metric": "TikTok creations",
@@ -748,7 +776,7 @@
    "week": "2026-12-06",
    "metric": "Shazams",
    "platform": "All platforms",
-   "value": 9,
+   "value": 11,
    "source": "Songstats"
   },
   {
@@ -756,6 +784,13 @@
    "metric": "Streams",
    "platform": "Spotify",
    "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-06",
+   "metric": "Playlist reach",
+   "platform": "Spotify",
+   "value": 23176,
    "source": "Songstats"
   }
  ],
@@ -794,6 +829,24 @@
    "who": "Apple Music Dance",
    "detail": "Editorial, top position #38",
    "link": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "New House Music Friday (Spotify)",
+   "type": "Playlist add",
+   "who": "Ben Dooks",
+   "detail": "Listener, top position #181",
+   "link": "https://open.spotify.com/playlist/5kyDTxrXdC6Qal62iEO5Ty",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Mix 101 FM – radio play",
+   "type": "Radio play",
+   "who": "Mix 101 FM",
+   "detail": "1 plays so far (ES), via Songstats",
+   "link": null,
    "status": "Done"
   },
   {
