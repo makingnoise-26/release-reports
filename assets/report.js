@@ -121,6 +121,8 @@
     }
     setText('h-streams', big(H.spotify_streams));
     setText('h-pop', H.spotify_popularity == null ? '–' : H.spotify_popularity);
+    const ssrc = $('#h-streams-src');
+    if (ssrc) ssrc.textContent = (H.spotify_streams_source || 'Songstats').startsWith('The Orchard') ? 'From The Orchard until Songstats catches up. ' : '';
     setText('h-shazams', big(H.shazams));
     setText('h-radio', big(H.radio_plays));
     setText('h-stations', H.radio_stations == null ? '–' : fmt(H.radio_stations));
@@ -277,7 +279,12 @@
 
     // Weekly
     const weekly = D.weekly || [];
-    const wStreams = weekly.filter((r) => r.metric === 'Streams' && r.value != null);
+    const wMap = new Map();
+    weekly.filter((r) => r.metric === 'Streams' && r.value != null).forEach((r) => {
+      const k = r.platform + '|' + r.week; const v = Number(r.value);
+      if (!wMap.has(k) || v > Number(wMap.get(k).value)) wMap.set(k, r);
+    });
+    const wStreams = [...wMap.values()];
     const plats = [...new Set(wStreams.map((r) => r.platform))];
     const colors = ['var(--accent)', 'var(--ok)', 'var(--accent2)', '#5b7bd5', '#b072c9'];
     lineChart($('#weekly-chart'), plats.map((p, i) => ({name: p, color: colors[i % colors.length], points: wStreams.filter((r) => r.platform === p).map((r) => ({x: new Date(r.week + 'T00:00:00Z'), y: Number(r.value)})).sort((a, b) => a.x - b.x)})), {

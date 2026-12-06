@@ -237,6 +237,13 @@ def main(slug):
     def total(rows):
         vals = [r["value"] for r in rows if r["value"] is not None]
         return (sum(vals), max(r["week"] for r in rows)) if vals else (None, None)
+    orch_spotify, orch_spotify_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "Spotify" and r["source"] == "Orchard Workstation"])
+    ss_spotify = headline.get("spotify_streams")
+    if orch_spotify is not None and (ss_spotify is None or orch_spotify > ss_spotify):
+        headline["spotify_streams"] = orch_spotify
+        headline["spotify_streams_source"] = f"The Orchard, to w/e {orch_spotify_to}"
+    else:
+        headline["spotify_streams_source"] = "Songstats"
     apple_streams, apple_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "Apple Music"])
     all_streams, all_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "All platforms"])
     sales = [r for r in weekly if r["metric"] == "Sales"]

@@ -12,10 +12,10 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-06T13:05:40Z",
+ "updated_at": "2026-12-06T16:25:32Z",
  "data_through": "2026-12-06",
  "headline": {
-  "spotify_streams": 0,
+  "spotify_streams": 368,
   "spotify_popularity": 1,
   "shazams": 16,
   "radio_plays": 1,
@@ -24,6 +24,7 @@
   "spotify_playlists_now": 5,
   "social_views": 109,
   "dj_support": 0,
+  "spotify_streams_source": "The Orchard, to w/e 2026-12-06",
   "apple_streams": 335,
   "apple_streams_to": "2026-12-06",
   "all_streams": null,
@@ -859,6 +860,13 @@
    "metric": "Streams",
    "platform": "Apple Music",
    "value": 335,
+   "source": "Orchard Workstation"
+  },
+  {
+   "week": "2026-12-06",
+   "metric": "Streams",
+   "platform": "Spotify",
+   "value": 368,
    "source": "Orchard Workstation"
   }
  ],
