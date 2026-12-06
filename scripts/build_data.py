@@ -237,6 +237,7 @@ def main(slug):
     def total(rows):
         vals = [r["value"] for r in rows if r["value"] is not None]
         return (sum(vals), max(r["week"] for r in rows)) if vals else (None, None)
+    apple_streams, apple_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "Apple Music"])
     all_streams, all_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "All platforms"])
     sales = [r for r in weekly if r["metric"] == "Sales"]
     downloads, downloads_to = total(sales)
@@ -244,7 +245,7 @@ def main(slug):
     for r in sales:
         if r["value"] is not None and r["platform"] not in (None, "All download stores", "All platforms"):
             by_store[r["platform"]] = by_store.get(r["platform"], 0) + r["value"]
-    headline.update({"all_streams": all_streams, "all_streams_to": all_streams_to, "downloads": downloads,
+    headline.update({"apple_streams": apple_streams, "apple_streams_to": apple_streams_to, "all_streams": all_streams, "all_streams_to": all_streams_to, "downloads": downloads,
                      "downloads_to": downloads_to,
                      "downloads_by_store": [{"store": k, "value": v} for k, v in sorted(by_store.items(), key=lambda x: -x[1])]})
 

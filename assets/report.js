@@ -112,6 +112,8 @@
     }
 
     // Headline tiles
+    setText('h-apple', big(H.apple_streams));
+    if (H.apple_streams != null) setText('h-apple-sub', `From The Orchard, to w/e ${d3.utcFormat('%-d %b')(new Date(H.apple_streams_to + 'T00:00:00Z'))}`);
     setText('h-downloads', big(H.downloads));
     if (H.downloads != null) {
       const bs = (H.downloads_by_store || []).slice(0, 4).map((x) => `${x.store} ${fmt(x.value)}`).join(' · ');
