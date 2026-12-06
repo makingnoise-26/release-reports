@@ -112,8 +112,6 @@
     }
 
     // Headline tiles
-    setText('h-all-streams', big(H.all_streams));
-    if (H.all_streams != null) setText('h-all-streams-sub', `Every streaming service, from The Orchard. To w/e ${d3.utcFormat('%-d %b')(new Date(H.all_streams_to + 'T00:00:00Z'))}`);
     setText('h-downloads', big(H.downloads));
     if (H.downloads != null) {
       const bs = (H.downloads_by_store || []).slice(0, 4).map((x) => `${x.store} ${fmt(x.value)}`).join(' · ');
