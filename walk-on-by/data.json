@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-05T06:37:59Z",
- "data_through": "2026-12-05",
+ "updated_at": "2026-12-06T06:38:15Z",
+ "data_through": "2026-12-06",
  "headline": {
   "spotify_streams": 0,
   "spotify_popularity": 1,
-  "shazams": 11,
+  "shazams": 16,
   "radio_plays": 1,
   "radio_stations": 1,
-  "playlist_reach": 23176,
-  "spotify_playlists_now": 1,
-  "social_views": 44,
+  "playlist_reach": 28796,
+  "spotify_playlists_now": 5,
+  "social_views": 109,
   "dj_support": 0
  },
  "pace": null,
@@ -38,6 +38,12 @@
     "day": 1,
     "spotify_streams": 0,
     "shazams": 11,
+    "radio_plays": 1
+   },
+   {
+    "day": 2,
+    "spotify_streams": 0,
+    "shazams": 16,
     "radio_plays": 1
    }
   ],
@@ -605,10 +611,10 @@
  "platforms": [
   {
    "platform": "Spotify",
-   "now": 1,
-   "total": 1,
+   "now": 5,
+   "total": 5,
    "editorial": 0,
-   "reach": 23176,
+   "reach": 28796,
    "charts": 0
   },
   {
@@ -702,12 +708,60 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23176,
+   "followers": 23183,
    "top": 181,
    "position": 181,
    "added": "2026-12-04",
    "removed": null,
    "url": "https://open.spotify.com/playlist/5kyDTxrXdC6Qal62iEO5Ty"
+  },
+  {
+   "playlist": "Acid Harry’s USB 2026",
+   "platform": "Spotify",
+   "curator": "ACID HARRY.",
+   "type": "Listener",
+   "followers": 2293,
+   "top": 129,
+   "position": 129,
+   "added": "2026-12-05",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/2z1vELm2YI8TPEQVFpF3xP"
+  },
+  {
+   "playlist": "Asphaltgold: Store Rotation",
+   "platform": "Spotify",
+   "curator": "Asphaltgold",
+   "type": "Listener",
+   "followers": 1544,
+   "top": 32,
+   "position": 32,
+   "added": "2026-12-05",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/75bEP8mPHv7zVNkHwfNzNi"
+  },
+  {
+   "playlist": "Friday Feelings 2026",
+   "platform": "Spotify",
+   "curator": "ACID HARRY.",
+   "type": "Listener",
+   "followers": 889,
+   "top": 82,
+   "position": 82,
+   "added": "2026-12-05",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/68YdY3rxQYBPf7cuBuMnJ1"
+  },
+  {
+   "playlist": "Ibiza Blues 2026",
+   "platform": "Spotify",
+   "curator": "ACID HARRY.",
+   "type": "Listener",
+   "followers": 887,
+   "top": 83,
+   "position": 83,
+   "added": "2026-12-05",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU"
   }
  ],
  "radio": {
@@ -749,7 +803,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 44,
+  "youtube_views": 109,
   "youtube_videos": 1
  },
  "posts": [
@@ -757,10 +811,10 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 613,
-   "views": 44,
+   "views": 109,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.1
+   "per_follower": 0.2
   }
  ],
  "dj": [],
@@ -776,7 +830,7 @@
    "week": "2026-12-06",
    "metric": "Shazams",
    "platform": "All platforms",
-   "value": 11,
+   "value": 16,
    "source": "Songstats"
   },
   {
@@ -790,11 +844,47 @@
    "week": "2026-12-06",
    "metric": "Playlist reach",
    "platform": "Spotify",
-   "value": 23176,
+   "value": 28796,
    "source": "Songstats"
   }
  ],
  "activity": [
+  {
+   "date": "2026-12-05",
+   "item": "Ibiza Blues 2026 (Spotify)",
+   "type": "Playlist add",
+   "who": "ACID HARRY.",
+   "detail": "Listener, top position #83",
+   "link": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-05",
+   "item": "Friday Feelings 2026 (Spotify)",
+   "type": "Playlist add",
+   "who": "ACID HARRY.",
+   "detail": "Listener, top position #82",
+   "link": "https://open.spotify.com/playlist/68YdY3rxQYBPf7cuBuMnJ1",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-05",
+   "item": "Asphaltgold: Store Rotation (Spotify)",
+   "type": "Playlist add",
+   "who": "Asphaltgold",
+   "detail": "Listener, top position #32",
+   "link": "https://open.spotify.com/playlist/75bEP8mPHv7zVNkHwfNzNi",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-05",
+   "item": "Acid Harry’s USB 2026 (Spotify)",
+   "type": "Playlist add",
+   "who": "ACID HARRY.",
+   "detail": "Listener, top position #129",
+   "link": "https://open.spotify.com/playlist/2z1vELm2YI8TPEQVFpF3xP",
+   "status": "Done"
+  },
   {
    "date": "2026-12-04",
    "item": "Release day",
