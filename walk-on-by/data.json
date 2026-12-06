@@ -12,7 +12,7 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-06T06:38:15Z",
+ "updated_at": "2026-12-06T12:04:11Z",
  "data_through": "2026-12-06",
  "headline": {
   "spotify_streams": 0,
@@ -23,7 +23,12 @@
   "playlist_reach": 28796,
   "spotify_playlists_now": 5,
   "social_views": 109,
-  "dj_support": 0
+  "dj_support": 0,
+  "all_streams": null,
+  "all_streams_to": null,
+  "downloads": null,
+  "downloads_to": null,
+  "downloads_by_store": []
  },
  "pace": null,
  "pace_series": {

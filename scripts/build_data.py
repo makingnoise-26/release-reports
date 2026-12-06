@@ -234,6 +234,20 @@ def main(slug):
     weekly = [{"week": r.get("week"), "metric": r.get("metric"), "platform": r.get("platform"),
                "value": num(r.get("value")) if not isinstance(r.get("value"), str) else (float(r["value"]) if r["value"] else None),
                "source": r.get("source")} for r in metrics if r.get("week")]
+    def total(rows):
+        vals = [r["value"] for r in rows if r["value"] is not None]
+        return (sum(vals), max(r["week"] for r in rows)) if vals else (None, None)
+    all_streams, all_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "All platforms"])
+    sales = [r for r in weekly if r["metric"] == "Sales"]
+    downloads, downloads_to = total(sales)
+    by_store = {}
+    for r in sales:
+        if r["value"] is not None and r["platform"] not in (None, "All download stores", "All platforms"):
+            by_store[r["platform"]] = by_store.get(r["platform"], 0) + r["value"]
+    headline.update({"all_streams": all_streams, "all_streams_to": all_streams_to, "downloads": downloads,
+                     "downloads_to": downloads_to,
+                     "downloads_by_store": [{"store": k, "value": v} for k, v in sorted(by_store.items(), key=lambda x: -x[1])]})
+
     activity = [{"date": r.get("date"), "item": r.get("item"), "type": r.get("type"), "who": r.get("outlet"),
                  "detail": r.get("detail"), "link": r.get("link"), "status": r.get("status")}
                 for r in notion_rows(load(os.path.join(raw, "activity.json")))]
