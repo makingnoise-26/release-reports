@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-06T16:25:32Z",
- "data_through": "2026-12-06",
+ "updated_at": "2026-12-07T06:38:12Z",
+ "data_through": "2026-12-07",
  "headline": {
   "spotify_streams": 368,
-  "spotify_popularity": 1,
-  "shazams": 16,
+  "spotify_popularity": 12,
+  "shazams": 18,
   "radio_plays": 1,
   "radio_stations": 1,
-  "playlist_reach": 28796,
-  "spotify_playlists_now": 5,
-  "social_views": 109,
+  "playlist_reach": 29170,
+  "spotify_playlists_now": 6,
+  "social_views": 137,
   "dj_support": 0,
   "spotify_streams_source": "The Orchard, to w/e 2026-12-06",
   "apple_streams": 335,
@@ -52,6 +52,12 @@
     "day": 2,
     "spotify_streams": 0,
     "shazams": 16,
+    "radio_plays": 1
+   },
+   {
+    "day": 3,
+    "spotify_streams": 0,
+    "shazams": 18,
     "radio_plays": 1
    }
   ],
@@ -619,10 +625,10 @@
  "platforms": [
   {
    "platform": "Spotify",
-   "now": 5,
-   "total": 5,
+   "now": 6,
+   "total": 6,
    "editorial": 0,
-   "reach": 28796,
+   "reach": 29170,
    "charts": 0
   },
   {
@@ -716,7 +722,7 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23183,
+   "followers": 23180,
    "top": 181,
    "position": 181,
    "added": "2026-12-04",
@@ -770,6 +776,18 @@
    "added": "2026-12-05",
    "removed": null,
    "url": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU"
+  },
+  {
+   "playlist": "This Is Jammer",
+   "platform": "Spotify",
+   "curator": "Spotify",
+   "type": "Artist Playlist",
+   "followers": 377,
+   "top": 1,
+   "position": 1,
+   "added": "2026-12-06",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz"
   }
  ],
  "radio": {
@@ -811,7 +829,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 109,
+  "youtube_views": 137,
   "youtube_videos": 1
  },
  "posts": [
@@ -819,7 +837,7 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 613,
-   "views": 109,
+   "views": 137,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
    "per_follower": 0.2
@@ -858,19 +876,56 @@
   {
    "week": "2026-12-06",
    "metric": "Streams",
-   "platform": "Apple Music",
-   "value": 335,
+   "platform": "Spotify",
+   "value": 368,
    "source": "Orchard Workstation"
   },
   {
    "week": "2026-12-06",
    "metric": "Streams",
-   "platform": "Spotify",
-   "value": 368,
+   "platform": "Apple Music",
+   "value": 335,
    "source": "Orchard Workstation"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Streams",
+   "platform": "Spotify",
+   "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Playlist reach",
+   "platform": "Spotify",
+   "value": 29170,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Shazams",
+   "platform": "All platforms",
+   "value": 2,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "TikTok creations",
+   "platform": "TikTok",
+   "value": 0,
+   "source": "Songstats"
   }
  ],
  "activity": [
+  {
+   "date": "2026-12-06",
+   "item": "This Is Jammer (Spotify)",
+   "type": "Playlist add",
+   "who": "Spotify",
+   "detail": "Artist Playlist, top position #1",
+   "link": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz",
+   "status": "Done"
+  },
   {
    "date": "2026-12-05",
    "item": "Ibiza Blues 2026 (Spotify)",
