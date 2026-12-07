@@ -12,7 +12,7 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-07T12:30:50Z",
+ "updated_at": "2026-12-07T12:50:57Z",
  "data_through": "2026-12-07",
  "headline": {
   "spotify_streams": 368,
@@ -1070,24 +1070,33 @@
  ],
  "promo": {
   "source": "Listen Up",
-  "captured_at": "2026-12-04T17:30:00Z",
+  "captured_at": "2026-12-07T12:50:00Z",
   "track": "Walk On By (Extended Mix)",
   "summary": {
-   "opened": 352,
-   "plays": 125,
-   "downloads": 24,
-   "ratings": 26,
-   "avg_rating": 4.0,
-   "no_interest": 28,
+   "opened": 437,
+   "plays": 173,
+   "downloads": 36,
+   "ratings": 40,
+   "avg_rating": 4.1,
+   "no_interest": 35,
    "rating_counts": {
     "1": 0,
     "2": 0,
-    "3": 6,
-    "4": 14,
-    "5": 6
+    "3": 8,
+    "4": 19,
+    "5": 13
    }
   },
   "detail": [
+   {
+    "reviewer": "Baby Weight",
+    "rating": 5,
+    "comment": "yeah this is vibes",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
    {
     "reviewer": "Baron",
     "rating": 5,
@@ -1103,6 +1112,33 @@
     "comment": "Nice production!",
     "favourite": "Walk On By (Extended Mix)",
     "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Ben Mabon / Koast Radio UK",
+    "rating": 5,
+    "comment": "Love This !",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 0,
+    "downloads": 0,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Dan Aux / SiriusXM",
+    "rating": 5,
+    "comment": "Ohhhi love this!!!!!!!! thank you. Love the cover art too.",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 2,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Daniel / Einklangsbrei Germany",
+    "rating": 5,
+    "comment": "Well, thats a banger - will put it new on rotation. Best Daniel laut.fm/einklangsbrei",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 3,
     "downloads": 1,
     "pre_saves": null
    },
@@ -1125,11 +1161,29 @@
     "pre_saves": null
    },
    {
+    "reviewer": "Ivo / Radio Nova Bulgaria",
+    "rating": 5,
+    "comment": "Addictive groove, melodic vibes and vocal. Thank you!",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
     "reviewer": "Josh / Feenixpawl",
     "rating": 5,
     "comment": "Great track, thanks for sending this one. Cheers, Feenixpawl",
     "favourite": "Walk On By (Extended Mix)",
     "plays": 0,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Mark Collie / Now Radio",
+    "rating": 5,
+    "comment": "Melodic & Fresh Groove - thanks for this - will support Played on my show on Now Radio- on Friday 04/12/2026 [7-10pm] https://onlineradiobox.com/uk/now/playlist/",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
     "downloads": 1,
     "pre_saves": null
    },
@@ -1140,6 +1194,15 @@
     "favourite": "Walk On By (Extended Mix)",
     "plays": 0,
     "downloads": 0,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Tough Love",
+    "rating": 5,
+    "comment": "thanks for the music",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
     "pre_saves": null
    },
    {
@@ -1170,11 +1233,29 @@
     "pre_saves": null
    },
    {
+    "reviewer": "Christian Homan / Twilight Ireland",
+    "rating": 4,
+    "comment": "like it",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
     "reviewer": "Claptone",
     "rating": 4,
     "comment": "Thank you for the music!",
     "favourite": "Walk On By (Extended Mix)",
     "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "DJ Phil / Ibiza Underground Radio",
+    "rating": 4,
+    "comment": "good deep release",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 2,
     "downloads": 1,
     "pre_saves": null
    },
@@ -1242,6 +1323,15 @@
     "pre_saves": null
    },
    {
+    "reviewer": "Saliva Commandos",
+    "rating": 4,
+    "comment": "Nice.",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 2,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
     "reviewer": "Sam Divine (Defected)",
     "rating": 4,
     "comment": "Dope!",
@@ -1260,9 +1350,27 @@
     "pre_saves": null
    },
    {
+    "reviewer": "Simon / Voice FM Southampton UK",
+    "rating": 4,
+    "comment": "Great track",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 0,
+    "pre_saves": null
+   },
+   {
     "reviewer": "Themba",
     "rating": 4,
     "comment": "Nice!",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Tomo Hirata / Futuregroove FM Japan",
+    "rating": 4,
+    "comment": "cool track",
     "favourite": "Walk On By (Extended Mix)",
     "plays": 1,
     "downloads": 1,
@@ -1287,9 +1395,27 @@
     "pre_saves": null
    },
    {
+    "reviewer": "Dave Price / Impulse Radio UK",
+    "rating": 3,
+    "comment": "One for my Club Beats show",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
     "reviewer": "Jamie Jones",
     "rating": 3,
     "comment": "Downloading to have a proper listen.",
+    "favourite": "Walk On By (Extended Mix)",
+    "plays": 1,
+    "downloads": 1,
+    "pre_saves": null
+   },
+   {
+    "reviewer": "Justin Dohman / Energy 98 US",
+    "rating": 3,
+    "comment": "thanks",
     "favourite": "Walk On By (Extended Mix)",
     "plays": 1,
     "downloads": 1,
