@@ -117,7 +117,8 @@
     setText('h-downloads', big(H.downloads));
     if (H.downloads != null) {
       const bs = (H.downloads_by_store || []).slice(0, 4).map((x) => `${x.store} ${fmt(x.value)}`).join(' · ');
-      setText('h-downloads-sub', `${bs ? bs + '. ' : ''}From The Orchard, to w/e ${d3.utcFormat('%-d %b')(new Date(H.downloads_to + 'T00:00:00Z'))}`);
+      const dsrc = (H.downloads_sources && H.downloads_sources.length) ? H.downloads_sources.join(' and ') : 'The Orchard';
+      setText('h-downloads-sub', `${bs ? bs + '. ' : ''}From ${dsrc}, to w/e ${d3.utcFormat('%-d %b')(new Date(H.downloads_to + 'T00:00:00Z'))}`);
     }
     setText('h-streams', big(H.spotify_streams));
     setText('h-pop', H.spotify_popularity == null ? '–' : H.spotify_popularity);

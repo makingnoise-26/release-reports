@@ -247,13 +247,20 @@ def main(slug):
     apple_streams, apple_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "Apple Music"])
     all_streams, all_streams_to = total([r for r in weekly if r["metric"] == "Streams" and r["platform"] == "All platforms"])
     sales = [r for r in weekly if r["metric"] == "Sales"]
+    # Store dashboards (e.g. Beatport Greenroom) are entered by hand as Source "Manual" so they show
+    # before The Orchard reports. Once The Orchard has any Sales row for a week, it covers every store
+    # that week, so hand-entered rows for that week are dropped to avoid counting a sale twice.
+    orch_weeks = {r["week"] for r in sales if r["source"] == "Orchard Workstation"}
+    sales = [r for r in sales if r["source"] == "Orchard Workstation" or r["week"] not in orch_weeks]
     downloads, downloads_to = total(sales)
+    src_names = {"Orchard Workstation": "The Orchard", "Manual": "store dashboards"}
+    downloads_sources = sorted({src_names.get(r["source"], r["source"] or "") for r in sales if r["value"] is not None} - {""})
     by_store = {}
     for r in sales:
         if r["value"] is not None and r["platform"] not in (None, "All download stores", "All platforms"):
             by_store[r["platform"]] = by_store.get(r["platform"], 0) + r["value"]
     headline.update({"apple_streams": apple_streams, "apple_streams_to": apple_streams_to, "all_streams": all_streams, "all_streams_to": all_streams_to, "downloads": downloads,
-                     "downloads_to": downloads_to,
+                     "downloads_to": downloads_to, "downloads_sources": downloads_sources,
                      "downloads_by_store": [{"store": k, "value": v} for k, v in sorted(by_store.items(), key=lambda x: -x[1])]})
 
     activity = [{"date": r.get("date"), "item": r.get("item"), "type": r.get("type"), "who": r.get("outlet"),
