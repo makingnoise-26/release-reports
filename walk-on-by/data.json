@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-08T06:38:37Z",
- "data_through": "2026-12-08",
+ "updated_at": "2026-12-09T06:39:03Z",
+ "data_through": "2026-12-09",
  "headline": {
   "spotify_streams": 368,
-  "spotify_popularity": 14,
-  "shazams": 19,
-  "radio_plays": 2,
+  "spotify_popularity": 15,
+  "shazams": 21,
+  "radio_plays": 3,
   "radio_stations": 2,
   "playlist_reach": 29173,
   "spotify_playlists_now": 6,
-  "social_views": 181,
+  "social_views": 225,
   "dj_support": 0,
   "spotify_streams_source": "The Orchard, to w/e 2026-12-06",
   "apple_streams": 335,
@@ -72,7 +72,13 @@
     "day": 4,
     "spotify_streams": 0,
     "shazams": 19,
-    "radio_plays": 2
+    "radio_plays": 3
+   },
+   {
+    "day": 5,
+    "spotify_streams": 0,
+    "shazams": 21,
+    "radio_plays": 3
    }
   ],
   "benchmark": [
@@ -736,7 +742,7 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23183,
+   "followers": 23181,
    "top": 181,
    "position": 181,
    "added": "2026-12-04",
@@ -748,7 +754,7 @@
    "platform": "Spotify",
    "curator": "ACID HARRY.",
    "type": "Listener",
-   "followers": 2293,
+   "followers": 2294,
    "top": 129,
    "position": 129,
    "added": "2026-12-05",
@@ -796,7 +802,7 @@
    "platform": "Spotify",
    "curator": "Spotify",
    "type": "Artist Playlist",
-   "followers": 377,
+   "followers": 378,
    "top": 1,
    "position": 1,
    "added": "2026-12-06",
@@ -807,6 +813,16 @@
  "radio": {
   "stations": [
    {
+    "station": "Shine 879",
+    "country": "GB",
+    "city": "London",
+    "type": "Airplay Radio",
+    "plays": 2,
+    "first": "2026-12-07",
+    "last": "2026-12-08",
+    "url": "http://www.shinedab.com/"
+   },
+   {
     "station": "Mix 101 FM",
     "country": "ES",
     "city": "Las Palmas de Gran Canaria",
@@ -815,26 +831,16 @@
     "first": "2026-12-04",
     "last": "2026-12-04",
     "url": "http://mixradio.eu/"
-   },
-   {
-    "station": "Shine 879",
-    "country": "GB",
-    "city": "London",
-    "type": "Airplay Radio",
-    "plays": 1,
-    "first": "2026-12-07",
-    "last": "2026-12-07",
-    "url": "http://www.shinedab.com/"
    }
   ],
   "countries": [
    {
-    "country": "ES",
+    "country": "GB",
     "stations": 1,
-    "plays": 1
+    "plays": 2
    },
    {
-    "country": "GB",
+    "country": "ES",
     "stations": 1,
     "plays": 1
    }
@@ -858,7 +864,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 181,
+  "youtube_views": 225,
   "youtube_videos": 1
  },
  "posts": [
@@ -866,10 +872,10 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 181,
+   "views": 225,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.3
+   "per_follower": 0.4
   }
  ],
  "dj": [],
@@ -905,15 +911,15 @@
   {
    "week": "2026-12-06",
    "metric": "Streams",
-   "platform": "Spotify",
-   "value": 368,
+   "platform": "Apple Music",
+   "value": 335,
    "source": "Orchard Workstation"
   },
   {
    "week": "2026-12-06",
    "metric": "Streams",
-   "platform": "Apple Music",
-   "value": 335,
+   "platform": "Spotify",
+   "value": 368,
    "source": "Orchard Workstation"
   },
   {
@@ -941,7 +947,7 @@
    "week": "2026-12-13",
    "metric": "Shazams",
    "platform": "All platforms",
-   "value": 3,
+   "value": 5,
    "source": "Songstats"
   },
   {
@@ -976,25 +982,7 @@
    "item": "Shine 879 – radio play",
    "type": "Radio play",
    "who": "Shine 879",
-   "detail": "1 plays so far (GB), via Songstats",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-06",
-   "item": "This Is Jammer (Spotify)",
-   "type": "Playlist add",
-   "who": "Spotify",
-   "detail": "Artist Playlist, top position #1",
-   "link": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz",
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-06",
-   "item": "Tough Love – DJ support",
-   "type": "DJ support",
-   "who": "Tough Love",
-   "detail": "Inflyte club promo, rated 5: \"thanks for the music\"",
+   "detail": "2 plays so far (GB), via Songstats",
    "link": null,
    "status": "Done"
   },
@@ -1009,11 +997,38 @@
   },
   {
    "date": "2026-12-06",
+   "item": "This Is Jammer (Spotify)",
+   "type": "Playlist add",
+   "who": "Spotify",
+   "detail": "Artist Playlist, top position #1",
+   "link": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-06",
    "item": "Simon (Voice FM Southampton) – DJ support",
    "type": "DJ support",
    "who": "Simon / Voice FM Southampton UK",
    "detail": "Inflyte club promo, rated 4: \"Great track\"",
    "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-06",
+   "item": "Tough Love – DJ support",
+   "type": "DJ support",
+   "who": "Tough Love",
+   "detail": "Inflyte club promo, rated 5: \"thanks for the music\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-05",
+   "item": "Ibiza Blues 2026 (Spotify)",
+   "type": "Playlist add",
+   "who": "ACID HARRY.",
+   "detail": "Listener, top position #83",
+   "link": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU",
    "status": "Done"
   },
   {
@@ -1041,15 +1056,6 @@
    "who": "ACID HARRY.",
    "detail": "Listener, top position #129",
    "link": "https://open.spotify.com/playlist/2z1vELm2YI8TPEQVFpF3xP",
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-05",
-   "item": "Ibiza Blues 2026 (Spotify)",
-   "type": "Playlist add",
-   "who": "ACID HARRY.",
-   "detail": "Listener, top position #83",
-   "link": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU",
    "status": "Done"
   },
   {
@@ -1153,6 +1159,24 @@
   },
   {
    "date": "2026-12-04",
+   "item": "John Power (Select Radio UK) – DJ support",
+   "type": "DJ support",
+   "who": "John Power / Select Radio UK",
+   "detail": "Inflyte club promo, rated 4: \"love the track\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Now Radio – Mark Collie",
+   "type": "Radio play",
+   "who": "Now Radio",
+   "detail": "Played on Mark Collie's show, Fri 4 Dec 7-10pm (reported on Inflyte)",
+   "link": "https://onlineradiobox.com/uk/now/playlist/",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
    "item": "Justin Dohman (Energy 98 US) – DJ support",
    "type": "DJ support",
    "who": "Justin Dohman / Energy 98 US",
@@ -1206,33 +1230,6 @@
    "status": "Done"
   },
   {
-   "date": "2026-12-04",
-   "item": "John Power (Select Radio UK) – DJ support",
-   "type": "DJ support",
-   "who": "John Power / Select Radio UK",
-   "detail": "Inflyte club promo, rated 4: \"love the track\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-04",
-   "item": "Now Radio – Mark Collie",
-   "type": "Radio play",
-   "who": "Now Radio",
-   "detail": "Played on Mark Collie's show, Fri 4 Dec 7-10pm (reported on Inflyte)",
-   "link": "https://onlineradiobox.com/uk/now/playlist/",
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-03",
-   "item": "BBC Radio 1Xtra – DJ Target",
-   "type": "Radio play",
-   "who": "BBC Radio 1Xtra",
-   "detail": "First Play feature on DJ Target's show: \"he's also very very very versed in making house music\"",
-   "link": "https://www.bbc.co.uk/sounds/play/m0034l37",
-   "status": "Done"
-  },
-  {
    "date": "2026-12-03",
    "item": "Bastian Bux – DJ support",
    "type": "DJ support",
@@ -1242,12 +1239,12 @@
    "status": "Done"
   },
   {
-   "date": "2026-12-02",
-   "item": "Feenixpawl – DJ support",
-   "type": "DJ support",
-   "who": "Josh / Feenixpawl",
-   "detail": "Inflyte club promo, rated 5: \"Great track, thanks for sending this one.\"",
-   "link": null,
+   "date": "2026-12-03",
+   "item": "BBC Radio 1Xtra – DJ Target",
+   "type": "Radio play",
+   "who": "BBC Radio 1Xtra",
+   "detail": "First Play feature on DJ Target's show: \"he's also very very very versed in making house music\"",
+   "link": "https://www.bbc.co.uk/sounds/play/m0034l37",
    "status": "Done"
   },
   {
@@ -1265,6 +1262,15 @@
    "type": "DJ support",
    "who": "Jerome Six",
    "detail": "Inflyte club promo, rated 4: \"Tune.\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-02",
+   "item": "Feenixpawl – DJ support",
+   "type": "DJ support",
+   "who": "Josh / Feenixpawl",
+   "detail": "Inflyte club promo, rated 5: \"Great track, thanks for sending this one.\"",
    "link": null,
    "status": "Done"
   },
