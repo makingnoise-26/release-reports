@@ -12,19 +12,19 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-10T06:38:37Z",
- "data_through": "2026-12-10",
+ "updated_at": "2026-12-11T06:38:18Z",
+ "data_through": "2026-12-11",
  "headline": {
-  "spotify_streams": 368,
-  "spotify_popularity": 16,
+  "spotify_streams": 1071,
+  "spotify_popularity": 17,
   "shazams": 24,
-  "radio_plays": 3,
-  "radio_stations": 2,
-  "playlist_reach": 29172,
-  "spotify_playlists_now": 6,
-  "social_views": 267,
+  "radio_plays": 7,
+  "radio_stations": 4,
+  "playlist_reach": 27625,
+  "spotify_playlists_now": 5,
+  "social_views": 312,
   "dj_support": 0,
-  "spotify_streams_source": "The Orchard, to w/e 2026-12-06",
+  "spotify_streams_source": "Songstats",
   "apple_streams": 335,
   "apple_streams_to": "2026-12-06",
   "all_streams": null,
@@ -41,7 +41,12 @@
    }
   ]
  },
- "pace": null,
+ "pace": {
+  "day": 7,
+  "streams": 1071,
+  "benchmark_streams": 8850,
+  "vs_pct": -88
+ },
  "pace_series": {
   "release": [
    {
@@ -82,9 +87,15 @@
    },
    {
     "day": 6,
-    "spotify_streams": 0,
+    "spotify_streams": 1071,
     "shazams": 24,
-    "radio_plays": 3
+    "radio_plays": 7
+   },
+   {
+    "day": 7,
+    "spotify_streams": 1071,
+    "shazams": 24,
+    "radio_plays": 7
    }
   ],
   "benchmark": [
@@ -651,15 +662,15 @@
  "platforms": [
   {
    "platform": "Spotify",
-   "now": 6,
+   "now": 5,
    "total": 6,
    "editorial": 0,
-   "reach": 29172,
+   "reach": 27625,
    "charts": 0
   },
   {
    "platform": "Apple Music",
-   "now": 2,
+   "now": 1,
    "total": 2,
    "editorial": 2,
    "reach": null,
@@ -667,7 +678,7 @@
   },
   {
    "platform": "Amazon Music",
-   "now": 1,
+   "now": 0,
    "total": 1,
    "editorial": 1,
    "reach": null,
@@ -714,41 +725,17 @@
    "type": "Editorial",
    "followers": null,
    "top": 38,
-   "position": 42,
+   "position": 77,
    "added": "2026-12-04",
    "removed": null,
    "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69"
-  },
-  {
-   "playlist": "New Music Daily",
-   "platform": "Apple Music",
-   "curator": "Apple Music",
-   "type": "Editorial",
-   "followers": null,
-   "top": 233,
-   "position": 237,
-   "added": "2026-12-04",
-   "removed": null,
-   "url": "https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5"
-  },
-  {
-   "playlist": "Brand New Music (GB)",
-   "platform": "Amazon Music",
-   "curator": "Amazon Music",
-   "type": "Editorial",
-   "followers": null,
-   "top": 53,
-   "position": 59,
-   "added": "2026-12-04",
-   "removed": null,
-   "url": "https://music.amazon.co.uk/playlists/B01LYFJHPB"
   },
   {
    "playlist": "New House Music Friday",
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23181,
+   "followers": 23178,
    "top": 181,
    "position": 181,
    "added": "2026-12-04",
@@ -766,18 +753,6 @@
    "added": "2026-12-05",
    "removed": null,
    "url": "https://open.spotify.com/playlist/2z1vELm2YI8TPEQVFpF3xP"
-  },
-  {
-   "playlist": "Asphaltgold: Store Rotation",
-   "platform": "Spotify",
-   "curator": "Asphaltgold",
-   "type": "Listener",
-   "followers": 1544,
-   "top": 32,
-   "position": 32,
-   "added": "2026-12-05",
-   "removed": null,
-   "url": "https://open.spotify.com/playlist/75bEP8mPHv7zVNkHwfNzNi"
   },
   {
    "playlist": "Friday Feelings 2026",
@@ -814,10 +789,56 @@
    "added": "2026-12-06",
    "removed": null,
    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz"
+  },
+  {
+   "playlist": "New Music Daily",
+   "platform": "Apple Music",
+   "curator": "Apple Music",
+   "type": "Editorial",
+   "followers": null,
+   "top": 233,
+   "position": null,
+   "added": "2026-12-04",
+   "removed": "2026-12-10",
+   "url": "https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5"
+  },
+  {
+   "playlist": "Brand New Music (GB)",
+   "platform": "Amazon Music",
+   "curator": "Amazon Music",
+   "type": "Editorial",
+   "followers": null,
+   "top": 53,
+   "position": null,
+   "added": "2026-12-04",
+   "removed": "2026-12-11",
+   "url": "https://music.amazon.co.uk/playlists/B01LYFJHPB"
+  },
+  {
+   "playlist": "Asphaltgold: Store Rotation",
+   "platform": "Spotify",
+   "curator": "Asphaltgold",
+   "type": "Listener",
+   "followers": 1544,
+   "top": 32,
+   "position": null,
+   "added": "2026-12-05",
+   "removed": "2026-12-11",
+   "url": "https://open.spotify.com/playlist/75bEP8mPHv7zVNkHwfNzNi"
   }
  ],
  "radio": {
   "stations": [
+   {
+    "station": "Select Radio",
+    "country": "GB",
+    "city": "London",
+    "type": "Airplay Radio",
+    "plays": 2,
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "url": "https://selectradioapp.com"
+   },
    {
     "station": "Shine 879",
     "country": "GB",
@@ -827,6 +848,16 @@
     "first": "2026-12-07",
     "last": "2026-12-08",
     "url": "http://www.shinedab.com/"
+   },
+   {
+    "station": "Select UK FM",
+    "country": "GB",
+    "city": "London",
+    "type": "Airplay Radio",
+    "plays": 2,
+    "first": "2026-12-10",
+    "last": "2026-12-10",
+    "url": "https://selectradioapp.com/"
    },
    {
     "station": "Mix 101 FM",
@@ -842,8 +873,8 @@
   "countries": [
    {
     "country": "GB",
-    "stations": 1,
-    "plays": 2
+    "stations": 3,
+    "plays": 6
    },
    {
     "country": "ES",
@@ -870,7 +901,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 267,
+  "youtube_views": 312,
   "youtube_videos": 1
  },
  "posts": [
@@ -878,10 +909,10 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 267,
+   "views": 312,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.4
+   "per_follower": 0.5
   }
  ],
  "dj": [],
@@ -917,15 +948,15 @@
   {
    "week": "2026-12-06",
    "metric": "Streams",
-   "platform": "Apple Music",
-   "value": 335,
+   "platform": "Spotify",
+   "value": 368,
    "source": "Orchard Workstation"
   },
   {
    "week": "2026-12-06",
    "metric": "Streams",
-   "platform": "Spotify",
-   "value": 368,
+   "platform": "Apple Music",
+   "value": 335,
    "source": "Orchard Workstation"
   },
   {
@@ -939,14 +970,14 @@
    "week": "2026-12-13",
    "metric": "Streams",
    "platform": "Spotify",
-   "value": 0,
+   "value": 1071,
    "source": "Songstats"
   },
   {
    "week": "2026-12-13",
    "metric": "Playlist reach",
    "platform": "Spotify",
-   "value": 29172,
+   "value": 27625,
    "source": "Songstats"
   },
   {
@@ -965,6 +996,24 @@
   }
  ],
  "activity": [
+  {
+   "date": "2026-12-10",
+   "item": "Select Radio – radio play",
+   "type": "Radio play",
+   "who": "Select Radio",
+   "detail": "2 plays so far (GB), via Songstats",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Select UK FM – radio play",
+   "type": "Radio play",
+   "who": "Select UK FM",
+   "detail": "2 plays so far (GB), via Songstats",
+   "link": null,
+   "status": "Done"
+  },
   {
    "date": "2026-12-07",
    "item": "Tomo Hirata (Futuregroove FM Japan) – DJ support",
@@ -994,20 +1043,20 @@
   },
   {
    "date": "2026-12-06",
-   "item": "This Is Jammer (Spotify)",
-   "type": "Playlist add",
-   "who": "Spotify",
-   "detail": "Artist Playlist, top position #1",
-   "link": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz",
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-06",
    "item": "Saliva Commandos – DJ support",
    "type": "DJ support",
    "who": "Saliva Commandos",
    "detail": "Inflyte club promo, rated 4: \"Nice.\"",
    "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-06",
+   "item": "This Is Jammer (Spotify)",
+   "type": "Playlist add",
+   "who": "Spotify",
+   "detail": "Artist Playlist, top position #1",
+   "link": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2ELFHz",
    "status": "Done"
   },
   {
@@ -1066,15 +1115,6 @@
   },
   {
    "date": "2026-12-05",
-   "item": "Christian Homan (Twilight Ireland) – DJ support",
-   "type": "DJ support",
-   "who": "Christian Homan / Twilight Ireland",
-   "detail": "Inflyte club promo, rated 4: \"like it\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-05",
    "item": "DJ Phil (Ibiza Underground Radio) – DJ support",
    "type": "DJ support",
    "who": "DJ Phil / Ibiza Underground Radio",
@@ -1106,6 +1146,15 @@
    "type": "DJ support",
    "who": "Daniel / Einklangsbrei Germany",
    "detail": "Inflyte club promo, rated 5: \"Well, thats a banger - will put it new on rotation.\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-05",
+   "item": "Christian Homan (Twilight Ireland) – DJ support",
+   "type": "DJ support",
+   "who": "Christian Homan / Twilight Ireland",
+   "detail": "Inflyte club promo, rated 4: \"like it\"",
    "link": null,
    "status": "Done"
   },
@@ -1165,6 +1214,33 @@
   },
   {
    "date": "2026-12-04",
+   "item": "John Power (Select Radio UK) – DJ support",
+   "type": "DJ support",
+   "who": "John Power / Select Radio UK",
+   "detail": "Inflyte club promo, rated 4: \"love the track\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Now Radio – Mark Collie",
+   "type": "Radio play",
+   "who": "Now Radio",
+   "detail": "Played on Mark Collie's show, Fri 4 Dec 7-10pm (reported on Inflyte)",
+   "link": "https://onlineradiobox.com/uk/now/playlist/",
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Justin Dohman (Energy 98 US) – DJ support",
+   "type": "DJ support",
+   "who": "Justin Dohman / Energy 98 US",
+   "detail": "Inflyte club promo, rated 3: \"thanks\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
    "item": "Baby Weight – DJ support",
    "type": "DJ support",
    "who": "Baby Weight",
@@ -1209,29 +1285,11 @@
    "status": "Done"
   },
   {
-   "date": "2026-12-04",
-   "item": "John Power (Select Radio UK) – DJ support",
+   "date": "2026-12-03",
+   "item": "Bastian Bux – DJ support",
    "type": "DJ support",
-   "who": "John Power / Select Radio UK",
-   "detail": "Inflyte club promo, rated 4: \"love the track\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-04",
-   "item": "Now Radio – Mark Collie",
-   "type": "Radio play",
-   "who": "Now Radio",
-   "detail": "Played on Mark Collie's show, Fri 4 Dec 7-10pm (reported on Inflyte)",
-   "link": "https://onlineradiobox.com/uk/now/playlist/",
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-04",
-   "item": "Justin Dohman (Energy 98 US) – DJ support",
-   "type": "DJ support",
-   "who": "Justin Dohman / Energy 98 US",
-   "detail": "Inflyte club promo, rated 3: \"thanks\"",
+   "who": "Bastian Bux",
+   "detail": "Inflyte club promo, rated 5: \"Nice production!\"",
    "link": null,
    "status": "Done"
   },
@@ -1242,24 +1300,6 @@
    "who": "BBC Radio 1Xtra",
    "detail": "First Play feature on DJ Target's show: \"he's also very very very versed in making house music\"",
    "link": "https://www.bbc.co.uk/sounds/play/m0034l37",
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-03",
-   "item": "Bastian Bux – DJ support",
-   "type": "DJ support",
-   "who": "Bastian Bux",
-   "detail": "Inflyte club promo, rated 5: \"Nice production!\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-02",
-   "item": "Feenixpawl – DJ support",
-   "type": "DJ support",
-   "who": "Josh / Feenixpawl",
-   "detail": "Inflyte club promo, rated 5: \"Great track, thanks for sending this one.\"",
-   "link": null,
    "status": "Done"
   },
   {
@@ -1281,11 +1321,56 @@
    "status": "Done"
   },
   {
+   "date": "2026-12-02",
+   "item": "Feenixpawl – DJ support",
+   "type": "DJ support",
+   "who": "Josh / Feenixpawl",
+   "detail": "Inflyte club promo, rated 5: \"Great track, thanks for sending this one.\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-01",
+   "item": "LouLou Players – DJ support",
+   "type": "DJ support",
+   "who": "LouLou Players",
+   "detail": "Club promo feedback via Listen Up: \"Loving it, thanks a lot!\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-01",
+   "item": "Alessa Khin – DJ support",
+   "type": "DJ support",
+   "who": "Alessa Khin",
+   "detail": "Club promo feedback via Listen Up: \"Merci 🙏🏻\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-01",
+   "item": "Sam Divine (Defected) – DJ support",
+   "type": "DJ support",
+   "who": "Sam Divine (Defected)",
+   "detail": "Club promo feedback via Listen Up: \"Dope!\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
    "date": "2026-12-01",
    "item": "Jamie Jones – DJ support",
    "type": "DJ support",
    "who": "Jamie Jones",
    "detail": "Club promo feedback via Listen Up: \"Downloading to have a proper listen.\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-01",
+   "item": "A-Trak – DJ support",
+   "type": "DJ support",
+   "who": "A-Trak",
+   "detail": "Club promo feedback via Listen Up: \"love this vocal\"",
    "link": null,
    "status": "Done"
   },
@@ -1412,42 +1497,6 @@
    "type": "DJ support",
    "who": "Claptone",
    "detail": "Club promo feedback via Listen Up: \"Thank you for the music!\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-01",
-   "item": "LouLou Players – DJ support",
-   "type": "DJ support",
-   "who": "LouLou Players",
-   "detail": "Club promo feedback via Listen Up: \"Loving it, thanks a lot!\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-01",
-   "item": "Alessa Khin – DJ support",
-   "type": "DJ support",
-   "who": "Alessa Khin",
-   "detail": "Club promo feedback via Listen Up: \"Merci 🙏🏻\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-01",
-   "item": "Sam Divine (Defected) – DJ support",
-   "type": "DJ support",
-   "who": "Sam Divine (Defected)",
-   "detail": "Club promo feedback via Listen Up: \"Dope!\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-01",
-   "item": "A-Trak – DJ support",
-   "type": "DJ support",
-   "who": "A-Trak",
-   "detail": "Club promo feedback via Listen Up: \"love this vocal\"",
    "link": null,
    "status": "Done"
   },
