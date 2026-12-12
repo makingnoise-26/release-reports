@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-11T06:38:18Z",
- "data_through": "2026-12-11",
+ "updated_at": "2026-12-12T06:38:37Z",
+ "data_through": "2026-12-12",
  "headline": {
-  "spotify_streams": 1071,
-  "spotify_popularity": 17,
+  "spotify_streams": 1268,
+  "spotify_popularity": 18,
   "shazams": 24,
   "radio_plays": 7,
   "radio_stations": 4,
-  "playlist_reach": 27625,
-  "spotify_playlists_now": 5,
-  "social_views": 312,
+  "playlist_reach": 4447,
+  "spotify_playlists_now": 4,
+  "social_views": 337,
   "dj_support": 0,
   "spotify_streams_source": "Songstats",
   "apple_streams": 335,
@@ -42,9 +42,9 @@
   ]
  },
  "pace": {
-  "day": 7,
-  "streams": 1071,
-  "benchmark_streams": 8850,
+  "day": 8,
+  "streams": 1268,
+  "benchmark_streams": 10935,
   "vs_pct": -88
  },
  "pace_series": {
@@ -93,7 +93,13 @@
    },
    {
     "day": 7,
-    "spotify_streams": 1071,
+    "spotify_streams": 1268,
+    "shazams": 24,
+    "radio_plays": 7
+   },
+   {
+    "day": 8,
+    "spotify_streams": 1268,
     "shazams": 24,
     "radio_plays": 7
    }
@@ -662,10 +668,10 @@
  "platforms": [
   {
    "platform": "Spotify",
-   "now": 5,
+   "now": 4,
    "total": 6,
    "editorial": 0,
-   "reach": 27625,
+   "reach": 4447,
    "charts": 0
   },
   {
@@ -731,25 +737,13 @@
    "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69"
   },
   {
-   "playlist": "New House Music Friday",
-   "platform": "Spotify",
-   "curator": "Ben Dooks",
-   "type": "Listener",
-   "followers": 23178,
-   "top": 181,
-   "position": 181,
-   "added": "2026-12-04",
-   "removed": null,
-   "url": "https://open.spotify.com/playlist/5kyDTxrXdC6Qal62iEO5Ty"
-  },
-  {
    "playlist": "Acid Harry’s USB 2026",
    "platform": "Spotify",
    "curator": "ACID HARRY.",
    "type": "Listener",
    "followers": 2293,
-   "top": 129,
-   "position": 129,
+   "top": 119,
+   "position": 119,
    "added": "2026-12-05",
    "removed": null,
    "url": "https://open.spotify.com/playlist/2z1vELm2YI8TPEQVFpF3xP"
@@ -760,8 +754,8 @@
    "curator": "ACID HARRY.",
    "type": "Listener",
    "followers": 889,
-   "top": 82,
-   "position": 82,
+   "top": 2,
+   "position": 2,
    "added": "2026-12-05",
    "removed": null,
    "url": "https://open.spotify.com/playlist/68YdY3rxQYBPf7cuBuMnJ1"
@@ -773,7 +767,7 @@
    "type": "Listener",
    "followers": 887,
    "top": 83,
-   "position": 83,
+   "position": 84,
    "added": "2026-12-05",
    "removed": null,
    "url": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU"
@@ -813,6 +807,18 @@
    "added": "2026-12-04",
    "removed": "2026-12-11",
    "url": "https://music.amazon.co.uk/playlists/B01LYFJHPB"
+  },
+  {
+   "playlist": "New House Music Friday",
+   "platform": "Spotify",
+   "curator": "Ben Dooks",
+   "type": "Listener",
+   "followers": 23183,
+   "top": 181,
+   "position": null,
+   "added": "2026-12-04",
+   "removed": "2026-12-11",
+   "url": "https://open.spotify.com/playlist/5kyDTxrXdC6Qal62iEO5Ty"
   },
   {
    "playlist": "Asphaltgold: Store Rotation",
@@ -901,7 +907,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 312,
+  "youtube_views": 337,
   "youtube_videos": 1
  },
  "posts": [
@@ -909,7 +915,7 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 312,
+   "views": 337,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
    "per_follower": 0.5
@@ -947,6 +953,13 @@
   },
   {
    "week": "2026-12-06",
+   "metric": "Sales",
+   "platform": "Beatport",
+   "value": 1,
+   "source": "Manual"
+  },
+  {
+   "week": "2026-12-06",
    "metric": "Streams",
    "platform": "Spotify",
    "value": 368,
@@ -960,27 +973,6 @@
    "source": "Orchard Workstation"
   },
   {
-   "week": "2026-12-06",
-   "metric": "Sales",
-   "platform": "Beatport",
-   "value": 1,
-   "source": "Manual"
-  },
-  {
-   "week": "2026-12-13",
-   "metric": "Streams",
-   "platform": "Spotify",
-   "value": 1071,
-   "source": "Songstats"
-  },
-  {
-   "week": "2026-12-13",
-   "metric": "Playlist reach",
-   "platform": "Spotify",
-   "value": 27625,
-   "source": "Songstats"
-  },
-  {
    "week": "2026-12-13",
    "metric": "Shazams",
    "platform": "All platforms",
@@ -992,6 +984,20 @@
    "metric": "TikTok creations",
    "platform": "TikTok",
    "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Streams",
+   "platform": "Spotify",
+   "value": 1268,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Playlist reach",
+   "platform": "Spotify",
+   "value": 4447,
    "source": "Songstats"
   }
  ],
