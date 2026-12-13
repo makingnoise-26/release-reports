@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-12T06:38:37Z",
- "data_through": "2026-12-12",
+ "updated_at": "2026-12-13T06:38:40Z",
+ "data_through": "2026-12-13",
  "headline": {
-  "spotify_streams": 1268,
-  "spotify_popularity": 18,
+  "spotify_streams": 1549,
+  "spotify_popularity": 19,
   "shazams": 24,
   "radio_plays": 7,
   "radio_stations": 4,
-  "playlist_reach": 4447,
+  "playlist_reach": 4445,
   "spotify_playlists_now": 4,
-  "social_views": 337,
+  "social_views": 371,
   "dj_support": 0,
   "spotify_streams_source": "Songstats",
   "apple_streams": 335,
@@ -42,10 +42,10 @@
   ]
  },
  "pace": {
-  "day": 8,
-  "streams": 1268,
+  "day": 9,
+  "streams": 1549,
   "benchmark_streams": 10935,
-  "vs_pct": -88
+  "vs_pct": -86
  },
  "pace_series": {
   "release": [
@@ -99,7 +99,13 @@
    },
    {
     "day": 8,
-    "spotify_streams": 1268,
+    "spotify_streams": 1549,
+    "shazams": 24,
+    "radio_plays": 7
+   },
+   {
+    "day": 9,
+    "spotify_streams": 1549,
     "shazams": 24,
     "radio_plays": 7
    }
@@ -671,7 +677,7 @@
    "now": 4,
    "total": 6,
    "editorial": 0,
-   "reach": 4447,
+   "reach": 4445,
    "charts": 0
   },
   {
@@ -753,7 +759,7 @@
    "platform": "Spotify",
    "curator": "ACID HARRY.",
    "type": "Listener",
-   "followers": 889,
+   "followers": 888,
    "top": 2,
    "position": 2,
    "added": "2026-12-05",
@@ -765,7 +771,7 @@
    "platform": "Spotify",
    "curator": "ACID HARRY.",
    "type": "Listener",
-   "followers": 887,
+   "followers": 886,
    "top": 83,
    "position": 84,
    "added": "2026-12-05",
@@ -813,7 +819,7 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23183,
+   "followers": 23187,
    "top": 181,
    "position": null,
    "added": "2026-12-04",
@@ -907,7 +913,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 337,
+  "youtube_views": 371,
   "youtube_videos": 1
  },
  "posts": [
@@ -915,10 +921,10 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 337,
+   "views": 371,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.5
+   "per_follower": 0.6
   }
  ],
  "dj": [],
@@ -953,13 +959,6 @@
   },
   {
    "week": "2026-12-06",
-   "metric": "Sales",
-   "platform": "Beatport",
-   "value": 1,
-   "source": "Manual"
-  },
-  {
-   "week": "2026-12-06",
    "metric": "Streams",
    "platform": "Spotify",
    "value": 368,
@@ -973,6 +972,27 @@
    "source": "Orchard Workstation"
   },
   {
+   "week": "2026-12-06",
+   "metric": "Sales",
+   "platform": "Beatport",
+   "value": 1,
+   "source": "Manual"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Streams",
+   "platform": "Spotify",
+   "value": 1549,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "Playlist reach",
+   "platform": "Spotify",
+   "value": 4445,
+   "source": "Songstats"
+  },
+  {
    "week": "2026-12-13",
    "metric": "Shazams",
    "platform": "All platforms",
@@ -984,20 +1004,6 @@
    "metric": "TikTok creations",
    "platform": "TikTok",
    "value": 0,
-   "source": "Songstats"
-  },
-  {
-   "week": "2026-12-13",
-   "metric": "Streams",
-   "platform": "Spotify",
-   "value": 1268,
-   "source": "Songstats"
-  },
-  {
-   "week": "2026-12-13",
-   "metric": "Playlist reach",
-   "platform": "Spotify",
-   "value": 4447,
    "source": "Songstats"
   }
  ],
