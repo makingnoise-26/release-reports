@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-13T06:38:40Z",
- "data_through": "2026-12-13",
+ "updated_at": "2026-12-14T06:38:17Z",
+ "data_through": "2026-12-14",
  "headline": {
   "spotify_streams": 1549,
   "spotify_popularity": 19,
-  "shazams": 24,
-  "radio_plays": 7,
+  "shazams": 41,
+  "radio_plays": 8,
   "radio_stations": 4,
   "playlist_reach": 4445,
   "spotify_playlists_now": 4,
-  "social_views": 371,
+  "social_views": 382,
   "dj_support": 0,
   "spotify_streams_source": "Songstats",
   "apple_streams": 335,
@@ -42,10 +42,10 @@
   ]
  },
  "pace": {
-  "day": 9,
+  "day": 10,
   "streams": 1549,
-  "benchmark_streams": 10935,
-  "vs_pct": -86
+  "benchmark_streams": 12130,
+  "vs_pct": -87
  },
  "pace_series": {
   "release": [
@@ -106,8 +106,14 @@
    {
     "day": 9,
     "spotify_streams": 1549,
-    "shazams": 24,
-    "radio_plays": 7
+    "shazams": 41,
+    "radio_plays": 8
+   },
+   {
+    "day": 10,
+    "spotify_streams": 1549,
+    "shazams": 41,
+    "radio_plays": 8
    }
   ],
   "benchmark": [
@@ -819,7 +825,7 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23187,
+   "followers": 23183,
    "top": 181,
    "position": null,
    "added": "2026-12-04",
@@ -831,7 +837,7 @@
    "platform": "Spotify",
    "curator": "Asphaltgold",
    "type": "Listener",
-   "followers": 1544,
+   "followers": 1543,
    "top": 32,
    "position": null,
    "added": "2026-12-05",
@@ -841,6 +847,16 @@
  ],
  "radio": {
   "stations": [
+   {
+    "station": "Select UK FM",
+    "country": "GB",
+    "city": "London",
+    "type": "Airplay Radio",
+    "plays": 3,
+    "first": "2026-12-10",
+    "last": "2026-12-13",
+    "url": "https://selectradioapp.com/"
+   },
    {
     "station": "Select Radio",
     "country": "GB",
@@ -862,16 +878,6 @@
     "url": "http://www.shinedab.com/"
    },
    {
-    "station": "Select UK FM",
-    "country": "GB",
-    "city": "London",
-    "type": "Airplay Radio",
-    "plays": 2,
-    "first": "2026-12-10",
-    "last": "2026-12-10",
-    "url": "https://selectradioapp.com/"
-   },
-   {
     "station": "Mix 101 FM",
     "country": "ES",
     "city": "Las Palmas de Gran Canaria",
@@ -886,7 +892,7 @@
    {
     "country": "GB",
     "stations": 3,
-    "plays": 6
+    "plays": 7
    },
    {
     "country": "ES",
@@ -913,7 +919,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 371,
+  "youtube_views": 382,
   "youtube_videos": 1
  },
  "posts": [
@@ -921,7 +927,7 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 371,
+   "views": 382,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
    "per_follower": 0.6
@@ -996,7 +1002,7 @@
    "week": "2026-12-13",
    "metric": "Shazams",
    "platform": "All platforms",
-   "value": 8,
+   "value": 25,
    "source": "Songstats"
   },
   {
@@ -1004,6 +1010,20 @@
    "metric": "TikTok creations",
    "platform": "TikTok",
    "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-20",
+   "metric": "TikTok creations",
+   "platform": "TikTok",
+   "value": 0,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-20",
+   "metric": "Playlist reach",
+   "platform": "Spotify",
+   "value": 4445,
    "source": "Songstats"
   }
  ],
@@ -1022,7 +1042,7 @@
    "item": "Select UK FM – radio play",
    "type": "Radio play",
    "who": "Select UK FM",
-   "detail": "2 plays so far (GB), via Songstats",
+   "detail": "3 plays so far (GB), via Songstats",
    "link": null,
    "status": "Done"
   },
