@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-14T06:38:17Z",
- "data_through": "2026-12-14",
+ "updated_at": "2026-12-15T06:37:32Z",
+ "data_through": "2026-12-15",
  "headline": {
-  "spotify_streams": 1549,
-  "spotify_popularity": 19,
-  "shazams": 41,
+  "spotify_streams": 1838,
+  "spotify_popularity": 21,
+  "shazams": 43,
   "radio_plays": 8,
   "radio_stations": 4,
   "playlist_reach": 4445,
   "spotify_playlists_now": 4,
-  "social_views": 382,
+  "social_views": 413,
   "dj_support": 0,
   "spotify_streams_source": "Songstats",
   "apple_streams": 335,
@@ -42,10 +42,10 @@
   ]
  },
  "pace": {
-  "day": 10,
-  "streams": 1549,
+  "day": 11,
+  "streams": 1838,
   "benchmark_streams": 12130,
-  "vs_pct": -87
+  "vs_pct": -85
  },
  "pace_series": {
   "release": [
@@ -111,8 +111,14 @@
    },
    {
     "day": 10,
-    "spotify_streams": 1549,
+    "spotify_streams": 1838,
     "shazams": 41,
+    "radio_plays": 8
+   },
+   {
+    "day": 11,
+    "spotify_streams": 1838,
+    "shazams": 43,
     "radio_plays": 8
    }
   ],
@@ -825,7 +831,7 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23183,
+   "followers": 23184,
    "top": 181,
    "position": null,
    "added": "2026-12-04",
@@ -837,7 +843,7 @@
    "platform": "Spotify",
    "curator": "Asphaltgold",
    "type": "Listener",
-   "followers": 1543,
+   "followers": 1542,
    "top": 32,
    "position": null,
    "added": "2026-12-05",
@@ -919,7 +925,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 382,
+  "youtube_views": 413,
   "youtube_videos": 1
  },
  "posts": [
@@ -927,10 +933,10 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 382,
+   "views": 413,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.6
+   "per_follower": 0.7
   }
  ],
  "dj": [],
@@ -1025,6 +1031,20 @@
    "platform": "Spotify",
    "value": 4445,
    "source": "Songstats"
+  },
+  {
+   "week": "2026-12-20",
+   "metric": "Streams",
+   "platform": "Spotify",
+   "value": 289,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-20",
+   "metric": "Shazams",
+   "platform": "All platforms",
+   "value": 2,
+   "source": "Songstats"
   }
  ],
  "activity": [
@@ -1043,6 +1063,96 @@
    "type": "Radio play",
    "who": "Select UK FM",
    "detail": "3 plays so far (GB), via Songstats",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Bakermat – DJ support",
+   "type": "DJ support",
+   "who": "Bakermat",
+   "detail": "Club promo via Listen Up report 10 Dec, rated 4: \"coool\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Noisehouse (Radio WW) – DJ support",
+   "type": "DJ support",
+   "who": "Noisehouse / Radio WW",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"for use in radio show promo folder\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Tim Urbanya (Rush Hour 202 Slovenia) – DJ support",
+   "type": "DJ support",
+   "who": "Tim Urbanya / Rush Hour 202 Slovenia",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"good one, thumbs up!\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Dan Morgan (Impulse Radio UK) – DJ support",
+   "type": "DJ support",
+   "who": "Dan Morgan / Impulse Radio UK",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 4: \"love it\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Andi Durrant (This Is Distorted UK) – DJ support",
+   "type": "DJ support",
+   "who": "Andi Durrant / This Is Distorted UK",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"Sounds great :D\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Atomix Radio – radio play",
+   "type": "Radio play",
+   "who": "Atomix Radio",
+   "detail": "Played 09:45 (UK), Listen Up airplay report",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "TJO (Block FM Japan) – DJ support",
+   "type": "DJ support",
+   "who": "TJO / Block FM Japan",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 4: \"Love it!\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Chris Caggs (ShakeDown Radio Australia) – DJ support",
+   "type": "DJ support",
+   "who": "Chris / Shakedown Radio Australia",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"This will make the ShakeDown Radio Podcast with Chris Caggs\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-09",
+   "item": "Einklangsbrei – radio play (9 Dec)",
+   "type": "Radio play",
+   "who": "Einklangsbrei",
+   "detail": "Played 03:04 (Germany), Listen Up airplay report",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-08",
+   "item": "Shine 879 – radio play (8 Dec)",
+   "type": "Radio play",
+   "who": "Shine 879",
+   "detail": "Played 21:18 (UK), Listen Up airplay report. Ree: \"Thanks this is great.\"",
    "link": null,
    "status": "Done"
   },
@@ -1070,6 +1180,15 @@
    "type": "Radio play",
    "who": "Shine 879",
    "detail": "2 plays so far (GB), via Songstats",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-07",
+   "item": "Einklangsbrei – radio play",
+   "type": "Radio play",
+   "who": "Einklangsbrei",
+   "detail": "Played 00:11 (Germany), Listen Up airplay report",
    "link": null,
    "status": "Done"
   },
@@ -1192,15 +1311,6 @@
   },
   {
    "date": "2026-12-04",
-   "item": "Release day",
-   "type": "Milestone",
-   "who": "All DSPs",
-   "detail": "Radio edit with the vocal intro goes live on release day.",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-04",
    "item": "New Music Daily (Apple Music)",
    "type": "Playlist add",
    "who": "Apple Music",
@@ -1313,6 +1423,24 @@
    "type": "DJ support",
    "who": "Dave Price / Impulse Radio UK",
    "detail": "Inflyte club promo, rated 3: \"One for my Club Beats show\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Release day",
+   "type": "Milestone",
+   "who": "All DSPs",
+   "detail": "Radio edit with the vocal intro goes live on release day.",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "House New Releases (Beatport)",
+   "type": "Playlist add",
+   "who": "Beatport",
+   "detail": "Editorial support from release Friday, confirmed by The Orchard",
    "link": null,
    "status": "Done"
   },
