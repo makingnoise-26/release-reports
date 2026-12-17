@@ -12,17 +12,17 @@
   "title": "Move Mountains",
   "release_date": "2026-07-31"
  },
- "updated_at": "2026-12-16T06:37:41Z",
- "data_through": "2026-12-16",
+ "updated_at": "2026-12-17T06:37:29Z",
+ "data_through": "2026-12-17",
  "headline": {
-  "spotify_streams": 2012,
-  "spotify_popularity": 21,
+  "spotify_streams": 2172,
+  "spotify_popularity": 22,
   "shazams": 47,
   "radio_plays": 9,
   "radio_stations": 4,
-  "playlist_reach": 4445,
-  "spotify_playlists_now": 4,
-  "social_views": 441,
+  "playlist_reach": 5099,
+  "spotify_playlists_now": 5,
+  "social_views": 476,
   "dj_support": 0,
   "spotify_streams_source": "Songstats",
   "apple_streams": 335,
@@ -42,9 +42,9 @@
   ]
  },
  "pace": {
-  "day": 12,
-  "streams": 2012,
-  "benchmark_streams": 13353,
+  "day": 13,
+  "streams": 2172,
+  "benchmark_streams": 14027,
   "vs_pct": -85
  },
  "pace_series": {
@@ -123,7 +123,13 @@
    },
    {
     "day": 12,
-    "spotify_streams": 2012,
+    "spotify_streams": 2172,
+    "shazams": 47,
+    "radio_plays": 9
+   },
+   {
+    "day": 13,
+    "spotify_streams": 2172,
     "shazams": 47,
     "radio_plays": 9
    }
@@ -692,10 +698,10 @@
  "platforms": [
   {
    "platform": "Spotify",
-   "now": 4,
-   "total": 6,
+   "now": 5,
+   "total": 7,
    "editorial": 0,
-   "reach": 4445,
+   "reach": 5099,
    "charts": 0
   },
   {
@@ -797,6 +803,18 @@
    "url": "https://open.spotify.com/playlist/2sgHexQkm0HvA9uxiUs3MU"
   },
   {
+   "playlist": "Wave Of The Week",
+   "platform": "Spotify",
+   "curator": "Christie",
+   "type": "Listener",
+   "followers": 654,
+   "top": 15,
+   "position": 15,
+   "added": "2026-12-16",
+   "removed": null,
+   "url": "https://open.spotify.com/playlist/4rTJ8YUdiY4UNRNpIipWwu"
+  },
+  {
    "playlist": "This Is Jammer",
    "platform": "Spotify",
    "curator": "Spotify",
@@ -837,7 +855,7 @@
    "platform": "Spotify",
    "curator": "Ben Dooks",
    "type": "Listener",
-   "followers": 23182,
+   "followers": 23183,
    "top": 181,
    "position": null,
    "added": "2026-12-04",
@@ -849,7 +867,7 @@
    "platform": "Spotify",
    "curator": "Asphaltgold",
    "type": "Listener",
-   "followers": 1542,
+   "followers": 1541,
    "top": 32,
    "position": null,
    "added": "2026-12-05",
@@ -931,7 +949,7 @@
   "instagram_videos": 0,
   "shorts_views": 0,
   "shorts": 0,
-  "youtube_views": 441,
+  "youtube_views": 476,
   "youtube_videos": 1
  },
  "posts": [
@@ -939,10 +957,10 @@
    "by": "Jammer - Topic",
    "platform": "YouTube",
    "followers": 614,
-   "views": 441,
+   "views": 476,
    "posted": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=gNTA0IDfZzc",
-   "per_follower": 0.7
+   "per_follower": 0.8
   }
  ],
  "dj": [],
@@ -977,13 +995,6 @@
   },
   {
    "week": "2026-12-06",
-   "metric": "Sales",
-   "platform": "Beatport",
-   "value": 1,
-   "source": "Manual"
-  },
-  {
-   "week": "2026-12-06",
    "metric": "Streams",
    "platform": "Spotify",
    "value": 368,
@@ -997,18 +1008,11 @@
    "source": "Orchard Workstation"
   },
   {
-   "week": "2026-12-13",
-   "metric": "Shazams",
-   "platform": "All platforms",
-   "value": 25,
-   "source": "Songstats"
-  },
-  {
-   "week": "2026-12-13",
-   "metric": "TikTok creations",
-   "platform": "TikTok",
-   "value": 0,
-   "source": "Songstats"
+   "week": "2026-12-06",
+   "metric": "Sales",
+   "platform": "Beatport",
+   "value": 1,
+   "source": "Manual"
   },
   {
    "week": "2026-12-13",
@@ -1025,6 +1029,20 @@
    "source": "Songstats"
   },
   {
+   "week": "2026-12-13",
+   "metric": "Shazams",
+   "platform": "All platforms",
+   "value": 25,
+   "source": "Songstats"
+  },
+  {
+   "week": "2026-12-13",
+   "metric": "TikTok creations",
+   "platform": "TikTok",
+   "value": 0,
+   "source": "Songstats"
+  },
+  {
    "week": "2026-12-20",
    "metric": "TikTok creations",
    "platform": "TikTok",
@@ -1035,14 +1053,14 @@
    "week": "2026-12-20",
    "metric": "Playlist reach",
    "platform": "Spotify",
-   "value": 4445,
+   "value": 5099,
    "source": "Songstats"
   },
   {
    "week": "2026-12-20",
    "metric": "Streams",
    "platform": "Spotify",
-   "value": 463,
+   "value": 623,
    "source": "Songstats"
   },
   {
@@ -1054,6 +1072,15 @@
   }
  ],
  "activity": [
+  {
+   "date": "2026-12-16",
+   "item": "Wave Of The Week (Spotify)",
+   "type": "Playlist add",
+   "who": "Christie",
+   "detail": "Listener, top position #15",
+   "link": "https://open.spotify.com/playlist/4rTJ8YUdiY4UNRNpIipWwu",
+   "status": "Done"
+  },
   {
    "date": "2026-12-10",
    "item": "Select Radio – radio play",
@@ -1069,24 +1096,6 @@
    "type": "Radio play",
    "who": "Select UK FM",
    "detail": "3 plays so far (GB), via Songstats",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-10",
-   "item": "Andi Durrant (This Is Distorted UK) – DJ support",
-   "type": "DJ support",
-   "who": "Andi Durrant / This Is Distorted UK",
-   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"Sounds great :D\"",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-10",
-   "item": "Chris Caggs (ShakeDown Radio Australia) – DJ support",
-   "type": "DJ support",
-   "who": "Chris / Shakedown Radio Australia",
-   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"This will make the ShakeDown Radio Podcast with Chris Caggs\"",
    "link": null,
    "status": "Done"
   },
@@ -1128,6 +1137,15 @@
   },
   {
    "date": "2026-12-10",
+   "item": "Andi Durrant (This Is Distorted UK) – DJ support",
+   "type": "DJ support",
+   "who": "Andi Durrant / This Is Distorted UK",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"Sounds great :D\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
    "item": "Atomix Radio – radio play",
    "type": "Radio play",
    "who": "Atomix Radio",
@@ -1141,6 +1159,15 @@
    "type": "DJ support",
    "who": "TJO / Block FM Japan",
    "detail": "Inflyte promo via Listen Up report 10 Dec, rated 4: \"Love it!\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-10",
+   "item": "Chris Caggs (ShakeDown Radio Australia) – DJ support",
+   "type": "DJ support",
+   "who": "Chris / Shakedown Radio Australia",
+   "detail": "Inflyte promo via Listen Up report 10 Dec, rated 5: \"This will make the ShakeDown Radio Podcast with Chris Caggs\"",
    "link": null,
    "status": "Done"
   },
@@ -1317,15 +1344,6 @@
   },
   {
    "date": "2026-12-04",
-   "item": "Release day",
-   "type": "Milestone",
-   "who": "All DSPs",
-   "detail": "Radio edit with the vocal intro goes live on release day.",
-   "link": null,
-   "status": "Done"
-  },
-  {
-   "date": "2026-12-04",
    "item": "New Music Daily (Apple Music)",
    "type": "Playlist add",
    "who": "Apple Music",
@@ -1438,6 +1456,15 @@
    "type": "DJ support",
    "who": "Dave Price / Impulse Radio UK",
    "detail": "Inflyte club promo, rated 3: \"One for my Club Beats show\"",
+   "link": null,
+   "status": "Done"
+  },
+  {
+   "date": "2026-12-04",
+   "item": "Release day",
+   "type": "Milestone",
+   "who": "All DSPs",
+   "detail": "Radio edit with the vocal intro goes live on release day.",
    "link": null,
    "status": "Done"
   },
